@@ -96,7 +96,7 @@ These results indicate that distinguishing between the 12 personal color subcate
 ```text
 ├── README.md
 ├── requirements.txt
-└── 0036_0037_0071_Syntax_UAS_ADI.ipynb
+└── Syntax ADI.ipynb
 ```
 
 The Jupyter Notebook contains the complete experimental workflow, from data preprocessing and model training to routing experiments and final evaluation.
